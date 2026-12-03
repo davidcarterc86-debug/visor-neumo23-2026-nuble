@@ -2,22 +2,22 @@
   {
     "comuna": "Chillán",
     "total_nomina": 2116,
-    "encontrado_valido": 1334,
-    "sin_registro": 717,
+    "encontrado_valido": 1345,
+    "sin_registro": 706,
     "requiere_revision": 34,
     "no_cumple_criterio": 20,
     "sin_run": 11,
-    "pct_encontrado_valido": 63.04
+    "pct_encontrado_valido": 63.56
   },
   {
     "comuna": "San Carlos",
     "total_nomina": 809,
-    "encontrado_valido": 593,
-    "sin_registro": 129,
+    "encontrado_valido": 600,
+    "sin_registro": 122,
     "requiere_revision": 72,
     "no_cumple_criterio": 14,
     "sin_run": 1,
-    "pct_encontrado_valido": 73.3
+    "pct_encontrado_valido": 74.17
   },
   {
     "comuna": "Chillán Viejo",
@@ -92,22 +92,22 @@
   {
     "comuna": "Quirihue",
     "total_nomina": 173,
-    "encontrado_valido": 99,
-    "sin_registro": 56,
+    "encontrado_valido": 100,
+    "sin_registro": 55,
     "requiere_revision": 16,
     "no_cumple_criterio": 2,
     "sin_run": 0,
-    "pct_encontrado_valido": 57.23
+    "pct_encontrado_valido": 57.8
   },
   {
     "comuna": "Ñiquén",
     "total_nomina": 169,
-    "encontrado_valido": 114,
-    "sin_registro": 45,
+    "encontrado_valido": 115,
+    "sin_registro": 44,
     "requiere_revision": 2,
     "no_cumple_criterio": 7,
     "sin_run": 1,
-    "pct_encontrado_valido": 67.46
+    "pct_encontrado_valido": 68.05
   },
   {
     "comuna": "Pinto",
@@ -133,9 +133,9 @@
     "comuna": "Sin dato / no informado",
     "total_nomina": 119,
     "encontrado_valido": 44,
-    "sin_registro": 60,
+    "sin_registro": 59,
     "requiere_revision": 4,
-    "no_cumple_criterio": 11,
+    "no_cumple_criterio": 12,
     "sin_run": 0,
     "pct_encontrado_valido": 36.97
   },
@@ -152,20 +152,20 @@
   {
     "comuna": "Fuera de la Región de Ñuble (agregado)",
     "total_nomina": 110,
-    "encontrado_valido": 55,
-    "sin_registro": 44,
+    "encontrado_valido": 56,
+    "sin_registro": 42,
     "requiere_revision": 1,
-    "no_cumple_criterio": 10,
+    "no_cumple_criterio": 11,
     "sin_run": 0,
-    "pct_encontrado_valido": 50.0
+    "pct_encontrado_valido": 50.91
   },
   {
     "comuna": "Ránquil",
     "total_nomina": 106,
     "encontrado_valido": 59,
-    "sin_registro": 31,
+    "sin_registro": 30,
     "requiere_revision": 7,
-    "no_cumple_criterio": 8,
+    "no_cumple_criterio": 9,
     "sin_run": 1,
     "pct_encontrado_valido": 55.66
   },

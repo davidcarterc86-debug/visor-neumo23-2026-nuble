@@ -31,3 +31,4 @@ fecha,hora,archivo_procesado,estado,universo,encontrado_valido,sin_registro,requ
 2026-11-10,09:37:36,Programaticas_2026.csv,OK,6480,4280,1800,240,138,22,627,230636
 2026-11-12,13:16:12,Programaticas_2026.csv,OK,6480,4284,1796,240,138,22,628,231276
 2026-11-18,10:00:38,Programaticas_2026.csv,OK,6480,4302,1779,239,138,22,630,232922
+2026-12-03,11:02:18,Programaticas_2026.csv,OK,6480,4323,1755,239,141,22,632,236156

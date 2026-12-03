@@ -1,10 +1,10 @@
 {
-  "total": 630,
+  "total": 632,
   "advertencia": "Este grupo NO forma parte de la nómina oficial de 6.480 personas. Fue identificado mediante cruce con Programaticas_2026.csv (RNI 2026). Su eventual incorporación a la nómina debe ser evaluada por la instancia responsable de la estrategia. Estas cifras NUNCA deben sumarse al universo de 6.480 en los indicadores principales.",
   "por_comuna_residencia": [
     {
       "comuna_residencia": "Chillán",
-      "n": 268
+      "n": 269
     },
     {
       "comuna_residencia": "Coelemu",
@@ -19,16 +19,16 @@
       "n": 32
     },
     {
-      "comuna_residencia": "Bulnes",
-      "n": 31
-    },
-    {
       "comuna_residencia": "Yungay",
       "n": 31
     },
     {
+      "comuna_residencia": "Bulnes",
+      "n": 31
+    },
+    {
       "comuna_residencia": "Quillón",
-      "n": 26
+      "n": 27
     },
     {
       "comuna_residencia": "Coihueco",
@@ -43,11 +43,11 @@
       "n": 16
     },
     {
-      "comuna_residencia": "Ránquil",
+      "comuna_residencia": "Pinto",
       "n": 15
     },
     {
-      "comuna_residencia": "Pinto",
+      "comuna_residencia": "Ránquil",
       "n": 15
     },
     {
@@ -98,7 +98,7 @@
       "codigo_deis": "17-301",
       "establecimiento": "Centro de Salud Familiar Violeta Parra",
       "comuna_ocurrencia": "Chillán",
-      "n": 54
+      "n": 55
     },
     {
       "codigo_deis": "17-108",
@@ -134,7 +134,7 @@
       "codigo_deis": "17-306",
       "establecimiento": "Centro de Salud Familiar Quillón",
       "comuna_ocurrencia": "Quillón",
-      "n": 23
+      "n": 24
     },
     {
       "codigo_deis": "17-103",
@@ -167,15 +167,15 @@
       "n": 13
     },
     {
-      "codigo_deis": "17-304",
-      "establecimiento": "Centro de Salud Familiar Isabel Riquelme",
-      "comuna_ocurrencia": "Chillán",
-      "n": 13
-    },
-    {
       "codigo_deis": "17-439",
       "establecimiento": "Posta de Salud Rural Ranguelmo",
       "comuna_ocurrencia": "Coelemu",
+      "n": 13
+    },
+    {
+      "codigo_deis": "17-304",
+      "establecimiento": "Centro de Salud Familiar Isabel Riquelme",
+      "comuna_ocurrencia": "Chillán",
       "n": 13
     },
     {
@@ -221,27 +221,27 @@
       "n": 7
     },
     {
-      "codigo_deis": "17-327",
-      "establecimiento": "Centro de Salud Familiar Treguaco",
-      "comuna_ocurrencia": "Treguaco",
-      "n": 7
-    },
-    {
       "codigo_deis": "17-324",
       "establecimiento": "Centro de Salud Familiar Los Volcanes",
       "comuna_ocurrencia": "Chillán",
       "n": 7
     },
     {
-      "codigo_deis": "17-311",
-      "establecimiento": "Centro de Salud Familiar Dr. José Duran Trujillo",
-      "comuna_ocurrencia": "San Carlos",
-      "n": 6
+      "codigo_deis": "17-327",
+      "establecimiento": "Centro de Salud Familiar Treguaco",
+      "comuna_ocurrencia": "Treguaco",
+      "n": 7
     },
     {
       "codigo_deis": "17-477",
       "establecimiento": "Posta de Salud Rural Chamizal",
       "comuna_ocurrencia": "El Carmen",
+      "n": 6
+    },
+    {
+      "codigo_deis": "17-311",
+      "establecimiento": "Centro de Salud Familiar Dr. José Duran Trujillo",
+      "comuna_ocurrencia": "San Carlos",
       "n": 6
     },
     {
@@ -257,6 +257,12 @@
       "n": 5
     },
     {
+      "codigo_deis": "17-322",
+      "establecimiento": "Centro de Salud Familiar Quinchamalí",
+      "comuna_ocurrencia": "Chillán",
+      "n": 4
+    },
+    {
       "codigo_deis": "17-310",
       "establecimiento": "Centro de Salud Familiar Pemuco",
       "comuna_ocurrencia": "Pemuco",
@@ -269,15 +275,9 @@
       "n": 4
     },
     {
-      "codigo_deis": "17-322",
-      "establecimiento": "Centro de Salud Familiar Quinchamalí",
-      "comuna_ocurrencia": "Chillán",
-      "n": 4
-    },
-    {
-      "codigo_deis": "17-314",
-      "establecimiento": "Centro de Salud Familiar Dr. David Benavente de Ninhue",
-      "comuna_ocurrencia": "Ninhue",
+      "codigo_deis": "17-331",
+      "establecimiento": "Centro de Salud Familiar Dra. Michelle Bachelet Jeria",
+      "comuna_ocurrencia": "Chillán Viejo",
       "n": 3
     },
     {
@@ -287,9 +287,9 @@
       "n": 3
     },
     {
-      "codigo_deis": "17-331",
-      "establecimiento": "Centro de Salud Familiar Dra. Michelle Bachelet Jeria",
-      "comuna_ocurrencia": "Chillán Viejo",
+      "codigo_deis": "17-314",
+      "establecimiento": "Centro de Salud Familiar Dr. David Benavente de Ninhue",
+      "comuna_ocurrencia": "Ninhue",
       "n": 3
     },
     {
@@ -297,12 +297,6 @@
       "establecimiento": "Centro de Salud Familiar Cobquecura",
       "comuna_ocurrencia": "Cobquecura",
       "n": 3
-    },
-    {
-      "codigo_deis": "17-308",
-      "establecimiento": "CESFAM DR. ALFONSO PARRA CARRIEL",
-      "comuna_ocurrencia": "San Ignacio",
-      "n": 2
     },
     {
       "codigo_deis": "17-706",
@@ -335,6 +329,12 @@
       "n": 2
     },
     {
+      "codigo_deis": "17-308",
+      "establecimiento": "CESFAM DR. ALFONSO PARRA CARRIEL",
+      "comuna_ocurrencia": "San Ignacio",
+      "n": 2
+    },
+    {
       "codigo_deis": "17-418",
       "establecimiento": "Centro Comunitario de Salud Familiar Chacay",
       "comuna_ocurrencia": "Ñiquén",
@@ -345,12 +345,6 @@
       "establecimiento": "Centro de Salud Familiar Quiriquina",
       "comuna_ocurrencia": "San Ignacio",
       "n": 2
-    },
-    {
-      "codigo_deis": "17-422",
-      "establecimiento": "Posta de Salud Rural La Gloria",
-      "comuna_ocurrencia": "Ñiquén",
-      "n": 1
     },
     {
       "codigo_deis": "17-468",
@@ -374,6 +368,12 @@
       "codigo_deis": "17-101",
       "establecimiento": "Hospital Clínico Herminda Martín (Chillán)",
       "comuna_ocurrencia": "Chillán",
+      "n": 1
+    },
+    {
+      "codigo_deis": "17-422",
+      "establecimiento": "Posta de Salud Rural La Gloria",
+      "comuna_ocurrencia": "Ñiquén",
       "n": 1
     },
     {
@@ -492,7 +492,7 @@
     },
     {
       "mes": "2026-11",
-      "n": 9
+      "n": 11
     }
   ]
 }

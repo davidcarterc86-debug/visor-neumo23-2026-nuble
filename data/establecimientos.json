@@ -3,25 +3,25 @@
     "codigo_deis": "17-329",
     "establecimiento": "Centro de Salud Familiar Teresa Baldechi",
     "comuna_ocurrencia": "San Carlos",
-    "total_encontrados": 351
+    "total_encontrados": 356
   },
   {
     "codigo_deis": "17-301",
     "establecimiento": "Centro de Salud Familiar Violeta Parra",
     "comuna_ocurrencia": "Chillán",
-    "total_encontrados": 279
+    "total_encontrados": 280
   },
   {
     "codigo_deis": "17-302",
     "establecimiento": "Centro de Salud Familiar San Ramón Nonato",
     "comuna_ocurrencia": "Chillán",
-    "total_encontrados": 222
+    "total_encontrados": 225
   },
   {
     "codigo_deis": "17-311",
     "establecimiento": "Centro de Salud Familiar Dr. José Duran Trujillo",
     "comuna_ocurrencia": "San Carlos",
-    "total_encontrados": 208
+    "total_encontrados": 209
   },
   {
     "codigo_deis": "17-318",
@@ -45,7 +45,7 @@
     "codigo_deis": "17-303",
     "establecimiento": "Centro de Salud Familiar Ultraestación Dr. Raúl San Martín González",
     "comuna_ocurrencia": "Chillán",
-    "total_encontrados": 157
+    "total_encontrados": 158
   },
   {
     "codigo_deis": "17-306",
@@ -57,7 +57,7 @@
     "codigo_deis": "17-324",
     "establecimiento": "Centro de Salud Familiar Los Volcanes",
     "comuna_ocurrencia": "Chillán",
-    "total_encontrados": 138
+    "total_encontrados": 139
   },
   {
     "codigo_deis": "17-103",
@@ -69,7 +69,7 @@
     "codigo_deis": "17-304",
     "establecimiento": "Centro de Salud Familiar Isabel Riquelme",
     "comuna_ocurrencia": "Chillán",
-    "total_encontrados": 131
+    "total_encontrados": 133
   },
   {
     "codigo_deis": "17-331",
@@ -108,15 +108,15 @@
     "total_encontrados": 92
   },
   {
-    "codigo_deis": "17-310",
-    "establecimiento": "Centro de Salud Familiar Pemuco",
-    "comuna_ocurrencia": "Pemuco",
-    "total_encontrados": 85
-  },
-  {
     "codigo_deis": "17-108",
     "establecimiento": "Hospital Comunitario de Salud Familiar Dr. Eduardo Contreras Trabucco de Coelemu",
     "comuna_ocurrencia": "Coelemu",
+    "total_encontrados": 85
+  },
+  {
+    "codigo_deis": "17-310",
+    "establecimiento": "Centro de Salud Familiar Pemuco",
+    "comuna_ocurrencia": "Pemuco",
     "total_encontrados": 85
   },
   {
@@ -147,7 +147,7 @@
     "codigo_deis": "17-313",
     "establecimiento": "Centro de Salud Familiar Ñiquén",
     "comuna_ocurrencia": "Ñiquén",
-    "total_encontrados": 63
+    "total_encontrados": 64
   },
   {
     "codigo_deis": "17-316",
@@ -171,13 +171,13 @@
     "codigo_deis": "17-319",
     "establecimiento": "Centro de Salud Familiar Quiriquina",
     "comuna_ocurrencia": "San Ignacio",
-    "total_encontrados": 45
+    "total_encontrados": 46
   },
   {
     "codigo_deis": "17-307",
     "establecimiento": "Centro de Salud Familiar Cobquecura",
     "comuna_ocurrencia": "Cobquecura",
-    "total_encontrados": 44
+    "total_encontrados": 45
   },
   {
     "codigo_deis": "17-315",
@@ -222,15 +222,15 @@
     "total_encontrados": 29
   },
   {
-    "codigo_deis": "17-706",
-    "establecimiento": "Centro Comunitario de Salud Familiar El Casino",
-    "comuna_ocurrencia": "Quillón",
-    "total_encontrados": 27
-  },
-  {
     "codigo_deis": "17-415",
     "establecimiento": "Centro Comunitario de Salud Familiar Cachapoal",
     "comuna_ocurrencia": "San Carlos",
+    "total_encontrados": 27
+  },
+  {
+    "codigo_deis": "17-706",
+    "establecimiento": "Centro Comunitario de Salud Familiar El Casino",
+    "comuna_ocurrencia": "Quillón",
     "total_encontrados": 27
   },
   {
@@ -238,6 +238,12 @@
     "establecimiento": "Posta de Salud Rural Recinto",
     "comuna_ocurrencia": "Pinto",
     "total_encontrados": 24
+  },
+  {
+    "codigo_deis": "17-405",
+    "establecimiento": "Posta de Salud Rural Capilla Cato",
+    "comuna_ocurrencia": "Chillán",
+    "total_encontrados": 22
   },
   {
     "codigo_deis": "17-471",
@@ -249,12 +255,6 @@
     "codigo_deis": "17-451",
     "establecimiento": "Posta de Salud Rural Buchupureo",
     "comuna_ocurrencia": "Cobquecura",
-    "total_encontrados": 19
-  },
-  {
-    "codigo_deis": "17-405",
-    "establecimiento": "Posta de Salud Rural Capilla Cato",
-    "comuna_ocurrencia": "Chillán",
     "total_encontrados": 19
   },
   {
@@ -330,9 +330,9 @@
     "total_encontrados": 6
   },
   {
-    "codigo_deis": "17-225",
-    "establecimiento": "Clínica Chillán",
-    "comuna_ocurrencia": "Chillán",
+    "codigo_deis": "17-729",
+    "establecimiento": "Centro Comunitario de Salud Familiar Valle Hondo",
+    "comuna_ocurrencia": "San Carlos",
     "total_encontrados": 5
   },
   {
@@ -342,10 +342,28 @@
     "total_encontrados": 5
   },
   {
+    "codigo_deis": "17-225",
+    "establecimiento": "Clínica Chillán",
+    "comuna_ocurrencia": "Chillán",
+    "total_encontrados": 5
+  },
+  {
     "codigo_deis": "17-468",
     "establecimiento": "Posta de Salud Rural Belén (Ñiquen)",
     "comuna_ocurrencia": "Ñiquén",
     "total_encontrados": 5
+  },
+  {
+    "codigo_deis": "17-452",
+    "establecimiento": "Posta de Salud Rural Colmuyao",
+    "comuna_ocurrencia": "Cobquecura",
+    "total_encontrados": 4
+  },
+  {
+    "codigo_deis": "17-406",
+    "establecimiento": "Posta de Salud Rural Minas del Prado",
+    "comuna_ocurrencia": "Coihueco",
+    "total_encontrados": 4
   },
   {
     "codigo_deis": "17-702",
@@ -360,33 +378,15 @@
     "total_encontrados": 4
   },
   {
-    "codigo_deis": "17-729",
-    "establecimiento": "Centro Comunitario de Salud Familiar Valle Hondo",
-    "comuna_ocurrencia": "San Carlos",
-    "total_encontrados": 4
-  },
-  {
-    "codigo_deis": "17-452",
-    "establecimiento": "Posta de Salud Rural Colmuyao",
-    "comuna_ocurrencia": "Cobquecura",
-    "total_encontrados": 4
-  },
-  {
     "codigo_deis": "17-439",
     "establecimiento": "Posta de Salud Rural Ranguelmo",
     "comuna_ocurrencia": "Coelemu",
     "total_encontrados": 4
   },
   {
-    "codigo_deis": "17-406",
-    "establecimiento": "Posta de Salud Rural Minas del Prado",
-    "comuna_ocurrencia": "Coihueco",
-    "total_encontrados": 4
-  },
-  {
-    "codigo_deis": "17-416",
-    "establecimiento": "Posta de Salud Rural Rivera de Ñuble",
-    "comuna_ocurrencia": "San Carlos",
+    "codigo_deis": "17-474",
+    "establecimiento": "Posta de Salud Rural Agua Santa",
+    "comuna_ocurrencia": "El Carmen",
     "total_encontrados": 3
   },
   {
@@ -396,15 +396,15 @@
     "total_encontrados": 3
   },
   {
-    "codigo_deis": "17-474",
-    "establecimiento": "Posta de Salud Rural Agua Santa",
-    "comuna_ocurrencia": "El Carmen",
+    "codigo_deis": "17-416",
+    "establecimiento": "Posta de Salud Rural Rivera de Ñuble",
+    "comuna_ocurrencia": "San Carlos",
     "total_encontrados": 3
   },
   {
-    "codigo_deis": "17-419",
-    "establecimiento": "Posta de Salud Rural Ñiquén",
-    "comuna_ocurrencia": "Ñiquén",
+    "codigo_deis": "17-437",
+    "establecimiento": "Posta de Salud Rural San Vicente (El Carmen)",
+    "comuna_ocurrencia": "El Carmen",
     "total_encontrados": 2
   },
   {
@@ -414,16 +414,10 @@
     "total_encontrados": 2
   },
   {
-    "codigo_deis": "17-437",
-    "establecimiento": "Posta de Salud Rural San Vicente (El Carmen)",
-    "comuna_ocurrencia": "El Carmen",
+    "codigo_deis": "17-419",
+    "establecimiento": "Posta de Salud Rural Ñiquén",
+    "comuna_ocurrencia": "Ñiquén",
     "total_encontrados": 2
-  },
-  {
-    "codigo_deis": "17-430",
-    "establecimiento": "Posta de Salud Rural Cartago",
-    "comuna_ocurrencia": "Pemuco",
-    "total_encontrados": 1
   },
   {
     "codigo_deis": "17-421",
@@ -441,6 +435,12 @@
     "codigo_deis": "17-462",
     "establecimiento": "Posta de Salud Rural Arizona",
     "comuna_ocurrencia": "San Carlos",
+    "total_encontrados": 1
+  },
+  {
+    "codigo_deis": "17-430",
+    "establecimiento": "Posta de Salud Rural Cartago",
+    "comuna_ocurrencia": "Pemuco",
     "total_encontrados": 1
   }
 ]
