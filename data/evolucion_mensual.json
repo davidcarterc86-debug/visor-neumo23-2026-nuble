@@ -53,5 +53,10 @@
     "mes": "2026-11",
     "nuevos_encontrados": 57,
     "acumulado": 4323
+  },
+  {
+    "mes": "2026-12",
+    "nuevos_encontrados": 6,
+    "acumulado": 4329
   }
 ]

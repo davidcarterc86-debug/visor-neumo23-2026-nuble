@@ -1,10 +1,10 @@
 {
-  "total": 632,
+  "total": 633,
   "advertencia": "Este grupo NO forma parte de la nómina oficial de 6.480 personas. Fue identificado mediante cruce con Programaticas_2026.csv (RNI 2026). Su eventual incorporación a la nómina debe ser evaluada por la instancia responsable de la estrategia. Estas cifras NUNCA deben sumarse al universo de 6.480 en los indicadores principales.",
   "por_comuna_residencia": [
     {
       "comuna_residencia": "Chillán",
-      "n": 269
+      "n": 270
     },
     {
       "comuna_residencia": "Coelemu",
@@ -98,7 +98,7 @@
       "codigo_deis": "17-301",
       "establecimiento": "Centro de Salud Familiar Violeta Parra",
       "comuna_ocurrencia": "Chillán",
-      "n": 55
+      "n": 56
     },
     {
       "codigo_deis": "17-108",
@@ -493,6 +493,10 @@
     {
       "mes": "2026-11",
       "n": 11
+    },
+    {
+      "mes": "2026-12",
+      "n": 1
     }
   ]
 }

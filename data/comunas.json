@@ -2,12 +2,12 @@
   {
     "comuna": "Chillán",
     "total_nomina": 2116,
-    "encontrado_valido": 1345,
-    "sin_registro": 706,
-    "requiere_revision": 34,
+    "encontrado_valido": 1348,
+    "sin_registro": 702,
+    "requiere_revision": 35,
     "no_cumple_criterio": 20,
     "sin_run": 11,
-    "pct_encontrado_valido": 63.56
+    "pct_encontrado_valido": 63.71
   },
   {
     "comuna": "San Carlos",
@@ -42,12 +42,12 @@
   {
     "comuna": "Bulnes",
     "total_nomina": 332,
-    "encontrado_valido": 216,
-    "sin_registro": 95,
+    "encontrado_valido": 217,
+    "sin_registro": 94,
     "requiere_revision": 8,
     "no_cumple_criterio": 12,
     "sin_run": 1,
-    "pct_encontrado_valido": 65.06
+    "pct_encontrado_valido": 65.36
   },
   {
     "comuna": "Quillón",
@@ -62,12 +62,12 @@
   {
     "comuna": "San Ignacio",
     "total_nomina": 236,
-    "encontrado_valido": 152,
-    "sin_registro": 82,
+    "encontrado_valido": 153,
+    "sin_registro": 81,
     "requiere_revision": 0,
     "no_cumple_criterio": 2,
     "sin_run": 0,
-    "pct_encontrado_valido": 64.41
+    "pct_encontrado_valido": 64.83
   },
   {
     "comuna": "Yungay",
@@ -212,12 +212,12 @@
   {
     "comuna": "Trehuaco",
     "total_nomina": 73,
-    "encontrado_valido": 58,
-    "sin_registro": 11,
+    "encontrado_valido": 59,
+    "sin_registro": 10,
     "requiere_revision": 2,
     "no_cumple_criterio": 2,
     "sin_run": 0,
-    "pct_encontrado_valido": 79.45
+    "pct_encontrado_valido": 80.82
   },
   {
     "comuna": "San Fabián",
