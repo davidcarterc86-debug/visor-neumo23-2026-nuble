@@ -161,15 +161,15 @@
       "n": 14
     },
     {
-      "codigo_deis": "17-318",
-      "establecimiento": "Centro de Salud Familiar Michelle Chandía Alarcón",
-      "comuna_ocurrencia": "Coihueco",
-      "n": 13
-    },
-    {
       "codigo_deis": "17-439",
       "establecimiento": "Posta de Salud Rural Ranguelmo",
       "comuna_ocurrencia": "Coelemu",
+      "n": 13
+    },
+    {
+      "codigo_deis": "17-318",
+      "establecimiento": "Centro de Salud Familiar Michelle Chandía Alarcón",
+      "comuna_ocurrencia": "Coihueco",
       "n": 13
     },
     {
