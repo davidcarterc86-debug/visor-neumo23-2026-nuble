@@ -2,12 +2,12 @@
   {
     "comuna": "Chillán",
     "total_nomina": 2116,
-    "encontrado_valido": 1349,
-    "sin_registro": 701,
+    "encontrado_valido": 1350,
+    "sin_registro": 700,
     "requiere_revision": 35,
     "no_cumple_criterio": 20,
     "sin_run": 11,
-    "pct_encontrado_valido": 63.75
+    "pct_encontrado_valido": 63.8
   },
   {
     "comuna": "San Carlos",
@@ -212,12 +212,12 @@
   {
     "comuna": "Trehuaco",
     "total_nomina": 73,
-    "encontrado_valido": 59,
-    "sin_registro": 10,
+    "encontrado_valido": 60,
+    "sin_registro": 9,
     "requiere_revision": 2,
     "no_cumple_criterio": 2,
     "sin_run": 0,
-    "pct_encontrado_valido": 80.82
+    "pct_encontrado_valido": 82.19
   },
   {
     "comuna": "San Fabián",

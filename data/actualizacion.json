@@ -1,12 +1,12 @@
 {
-  "fecha": "2026-12-09",
-  "hora": "12:21:21",
+  "fecha": "2026-12-14",
+  "hora": "15:30:28",
   "archivo_procesado": "Programaticas_2026.csv",
   "ruta_archivo_procesado": "D:\\PNI\\PROG\\NACIONAL\\Programaticas_2026.csv",
-  "tamano_bytes": 2458816530,
-  "registros_leidos_rni": 5190265,
-  "registros_neumo23_brutos": 253573,
-  "registros_neumo23_validos": 237490,
-  "registros_epro_excluidos": 136,
+  "tamano_bytes": 2475027321,
+  "registros_leidos_rni": 5224844,
+  "registros_neumo23_brutos": 254153,
+  "registros_neumo23_validos": 238008,
+  "registros_epro_excluidos": 137,
   "estado": "OK"
 }
