@@ -2,12 +2,12 @@
   {
     "comuna": "Chillán",
     "total_nomina": 2116,
-    "encontrado_valido": 1350,
-    "sin_registro": 700,
+    "encontrado_valido": 1351,
+    "sin_registro": 699,
     "requiere_revision": 35,
     "no_cumple_criterio": 20,
     "sin_run": 11,
-    "pct_encontrado_valido": 63.8
+    "pct_encontrado_valido": 63.85
   },
   {
     "comuna": "San Carlos",
