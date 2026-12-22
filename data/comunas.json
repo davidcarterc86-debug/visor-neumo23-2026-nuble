@@ -2,22 +2,22 @@
   {
     "comuna": "Chillán",
     "total_nomina": 2116,
-    "encontrado_valido": 1351,
-    "sin_registro": 699,
+    "encontrado_valido": 1352,
+    "sin_registro": 698,
     "requiere_revision": 35,
     "no_cumple_criterio": 20,
     "sin_run": 11,
-    "pct_encontrado_valido": 63.85
+    "pct_encontrado_valido": 63.89
   },
   {
     "comuna": "San Carlos",
     "total_nomina": 809,
-    "encontrado_valido": 600,
-    "sin_registro": 122,
+    "encontrado_valido": 602,
+    "sin_registro": 120,
     "requiere_revision": 72,
     "no_cumple_criterio": 14,
     "sin_run": 1,
-    "pct_encontrado_valido": 74.17
+    "pct_encontrado_valido": 74.41
   },
   {
     "comuna": "Chillán Viejo",
@@ -42,12 +42,12 @@
   {
     "comuna": "Bulnes",
     "total_nomina": 332,
-    "encontrado_valido": 217,
-    "sin_registro": 94,
+    "encontrado_valido": 218,
+    "sin_registro": 93,
     "requiere_revision": 8,
     "no_cumple_criterio": 12,
     "sin_run": 1,
-    "pct_encontrado_valido": 65.36
+    "pct_encontrado_valido": 65.66
   },
   {
     "comuna": "Quillón",
@@ -62,12 +62,12 @@
   {
     "comuna": "San Ignacio",
     "total_nomina": 236,
-    "encontrado_valido": 153,
-    "sin_registro": 81,
+    "encontrado_valido": 154,
+    "sin_registro": 80,
     "requiere_revision": 0,
     "no_cumple_criterio": 2,
     "sin_run": 0,
-    "pct_encontrado_valido": 64.83
+    "pct_encontrado_valido": 65.25
   },
   {
     "comuna": "Yungay",

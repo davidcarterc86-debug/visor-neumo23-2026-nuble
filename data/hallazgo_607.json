@@ -1,5 +1,5 @@
 {
-  "total": 633,
+  "total": 634,
   "advertencia": "Este grupo NO forma parte de la nómina oficial de 6.480 personas. Fue identificado mediante cruce con Programaticas_2026.csv (RNI 2026). Su eventual incorporación a la nómina debe ser evaluada por la instancia responsable de la estrategia. Estas cifras NUNCA deben sumarse al universo de 6.480 en los indicadores principales.",
   "por_comuna_residencia": [
     {
@@ -43,16 +43,16 @@
       "n": 16
     },
     {
+      "comuna_residencia": "Ñiquén",
+      "n": 15
+    },
+    {
       "comuna_residencia": "Pinto",
       "n": 15
     },
     {
       "comuna_residencia": "Ránquil",
       "n": 15
-    },
-    {
-      "comuna_residencia": "Ñiquén",
-      "n": 14
     },
     {
       "comuna_residencia": "Trehuaco",
@@ -206,7 +206,7 @@
       "codigo_deis": "17-313",
       "establecimiento": "Centro de Salud Familiar Ñiquén",
       "comuna_ocurrencia": "Ñiquén",
-      "n": 9
+      "n": 10
     },
     {
       "codigo_deis": "17-325",
@@ -496,7 +496,7 @@
     },
     {
       "mes": "2026-12",
-      "n": 1
+      "n": 2
     }
   ]
 }
