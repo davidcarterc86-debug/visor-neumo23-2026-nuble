@@ -1,5 +1,5 @@
 {
-  "total": 634,
+  "total": 636,
   "advertencia": "Este grupo NO forma parte de la nómina oficial de 6.480 personas. Fue identificado mediante cruce con Programaticas_2026.csv (RNI 2026). Su eventual incorporación a la nómina debe ser evaluada por la instancia responsable de la estrategia. Estas cifras NUNCA deben sumarse al universo de 6.480 en los indicadores principales.",
   "por_comuna_residencia": [
     {
@@ -39,16 +39,16 @@
       "n": 17
     },
     {
-      "comuna_residencia": "Quirihue",
+      "comuna_residencia": "Ñiquén",
       "n": 16
     },
     {
-      "comuna_residencia": "Ñiquén",
-      "n": 15
+      "comuna_residencia": "Pinto",
+      "n": 16
     },
     {
-      "comuna_residencia": "Pinto",
-      "n": 15
+      "comuna_residencia": "Quirihue",
+      "n": 16
     },
     {
       "comuna_residencia": "Ránquil",
@@ -167,6 +167,12 @@
       "n": 13
     },
     {
+      "codigo_deis": "17-317",
+      "establecimiento": "Centro de Salud Familiar Pinto",
+      "comuna_ocurrencia": "Pinto",
+      "n": 13
+    },
+    {
       "codigo_deis": "17-439",
       "establecimiento": "Posta de Salud Rural Ranguelmo",
       "comuna_ocurrencia": "Coelemu",
@@ -179,10 +185,10 @@
       "n": 13
     },
     {
-      "codigo_deis": "17-317",
-      "establecimiento": "Centro de Salud Familiar Pinto",
-      "comuna_ocurrencia": "Pinto",
-      "n": 12
+      "codigo_deis": "17-313",
+      "establecimiento": "Centro de Salud Familiar Ñiquén",
+      "comuna_ocurrencia": "Ñiquén",
+      "n": 11
     },
     {
       "codigo_deis": "17-326",
@@ -200,12 +206,6 @@
       "codigo_deis": "17-330",
       "establecimiento": "Centro de Salud Familiar Sol de Oriente",
       "comuna_ocurrencia": "Chillán",
-      "n": 10
-    },
-    {
-      "codigo_deis": "17-313",
-      "establecimiento": "Centro de Salud Familiar Ñiquén",
-      "comuna_ocurrencia": "Ñiquén",
       "n": 10
     },
     {
@@ -496,7 +496,7 @@
     },
     {
       "mes": "2026-12",
-      "n": 2
+      "n": 4
     }
   ]
 }

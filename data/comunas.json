@@ -42,12 +42,12 @@
   {
     "comuna": "Bulnes",
     "total_nomina": 332,
-    "encontrado_valido": 218,
-    "sin_registro": 93,
+    "encontrado_valido": 219,
+    "sin_registro": 92,
     "requiere_revision": 8,
     "no_cumple_criterio": 12,
     "sin_run": 1,
-    "pct_encontrado_valido": 65.66
+    "pct_encontrado_valido": 65.96
   },
   {
     "comuna": "Quillón",
@@ -62,12 +62,12 @@
   {
     "comuna": "San Ignacio",
     "total_nomina": 236,
-    "encontrado_valido": 154,
-    "sin_registro": 80,
-    "requiere_revision": 0,
+    "encontrado_valido": 155,
+    "sin_registro": 78,
+    "requiere_revision": 1,
     "no_cumple_criterio": 2,
     "sin_run": 0,
-    "pct_encontrado_valido": 65.25
+    "pct_encontrado_valido": 65.68
   },
   {
     "comuna": "Yungay",
@@ -142,12 +142,12 @@
   {
     "comuna": "Pemuco",
     "total_nomina": 119,
-    "encontrado_valido": 90,
-    "sin_registro": 24,
+    "encontrado_valido": 91,
+    "sin_registro": 23,
     "requiere_revision": 3,
     "no_cumple_criterio": 2,
     "sin_run": 0,
-    "pct_encontrado_valido": 75.63
+    "pct_encontrado_valido": 76.47
   },
   {
     "comuna": "Fuera de la Región de Ñuble (agregado)",

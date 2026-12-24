@@ -1,15 +1,15 @@
 {
   "universo_nominal": 6480,
   "categorias": {
-    "encontrado_valido": 4338,
-    "sin_registro": 1739,
-    "requiere_revision": 240,
+    "encontrado_valido": 4341,
+    "sin_registro": 1735,
+    "requiere_revision": 241,
     "no_cumple_criterio": 141,
     "sin_run": 22
   },
   "suma_verificacion": 6480,
-  "pct_avance_sobre_nomina": 66.94,
-  "n_607_fuera_nomina": 634,
-  "fecha_generacion_datos": "2026-12-22",
+  "pct_avance_sobre_nomina": 66.99,
+  "n_607_fuera_nomina": 636,
+  "fecha_generacion_datos": "2026-12-24",
   "fuente_datos_nacionales": "Programaticas_2026.csv (extracto usado en esta generación)"
 }

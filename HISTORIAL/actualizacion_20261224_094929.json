@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-12-24",
+  "hora": "09:49:29",
+  "archivo_procesado": "Programaticas_2026.csv",
+  "estado": "OK",
+  "mensaje_error": null,
+  "universo": 6480,
+  "categorias": {
+    "encontrado_valido": 4341,
+    "sin_registro": 1735,
+    "requiere_revision": 241,
+    "no_cumple_criterio": 141,
+    "sin_run": 22
+  },
+  "n_607_fuera_nomina": 636,
+  "registros_neumo23_validos": 240226
+}
