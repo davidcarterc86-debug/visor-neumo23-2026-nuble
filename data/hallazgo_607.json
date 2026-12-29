@@ -185,15 +185,15 @@
       "n": 13
     },
     {
-      "codigo_deis": "17-313",
-      "establecimiento": "Centro de Salud Familiar Ñiquén",
-      "comuna_ocurrencia": "Ñiquén",
-      "n": 11
-    },
-    {
       "codigo_deis": "17-326",
       "establecimiento": "Centro de Salud Familiar Santa Clara",
       "comuna_ocurrencia": "Bulnes",
+      "n": 11
+    },
+    {
+      "codigo_deis": "17-313",
+      "establecimiento": "Centro de Salud Familiar Ñiquén",
+      "comuna_ocurrencia": "Ñiquén",
       "n": 11
     },
     {

@@ -22,12 +22,12 @@
   {
     "comuna": "Chillán Viejo",
     "total_nomina": 367,
-    "encontrado_valido": 272,
-    "sin_registro": 55,
+    "encontrado_valido": 273,
+    "sin_registro": 54,
     "requiere_revision": 30,
     "no_cumple_criterio": 4,
     "sin_run": 6,
-    "pct_encontrado_valido": 74.11
+    "pct_encontrado_valido": 74.39
   },
   {
     "comuna": "Coihueco",
@@ -123,9 +123,9 @@
     "comuna": "Coelemu",
     "total_nomina": 148,
     "encontrado_valido": 87,
-    "sin_registro": 52,
+    "sin_registro": 51,
     "requiere_revision": 0,
-    "no_cumple_criterio": 9,
+    "no_cumple_criterio": 10,
     "sin_run": 0,
     "pct_encontrado_valido": 58.78
   },
@@ -152,12 +152,12 @@
   {
     "comuna": "Fuera de la Región de Ñuble (agregado)",
     "total_nomina": 110,
-    "encontrado_valido": 56,
-    "sin_registro": 42,
+    "encontrado_valido": 57,
+    "sin_registro": 41,
     "requiere_revision": 1,
     "no_cumple_criterio": 11,
     "sin_run": 0,
-    "pct_encontrado_valido": 50.91
+    "pct_encontrado_valido": 51.82
   },
   {
     "comuna": "Ránquil",
@@ -192,12 +192,12 @@
   {
     "comuna": "Cobquecura",
     "total_nomina": 88,
-    "encontrado_valido": 60,
-    "sin_registro": 24,
+    "encontrado_valido": 61,
+    "sin_registro": 23,
     "requiere_revision": 2,
     "no_cumple_criterio": 2,
     "sin_run": 0,
-    "pct_encontrado_valido": 68.18
+    "pct_encontrado_valido": 69.32
   },
   {
     "comuna": "Portezuelo",
